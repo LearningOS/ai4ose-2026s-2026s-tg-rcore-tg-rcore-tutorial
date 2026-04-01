@@ -1,0 +1,20 @@
+[package]
+name = "tg-ch4"
+version = "0.0.1"
+edition = "2021"
+authors = ["YdrMaster <ydrml@hotmail.com>"]
+
+[dependencies]
+sbi-rt = { version = "0.0.2", features = ["legacy"] }
+xmas-elf = "0.8.0"
+riscv = "0.10.1"
+
+tg-linker = { path = "../tg-linker" }
+tg-console = { path = "../tg-console" }
+tg-kernel-context = { path = "../tg-kernel-context", features = ["foreign"] }
+tg-kernel-alloc = { path = "../tg-kernel-alloc" }
+tg-kernel-vm = { path = "../tg-kernel-vm" }
+tg-syscall = { path = "../tg-syscall", features = ["kernel"] }
+
+[build-dependencies]
+tg-linker = { path = "../tg-linker" }
