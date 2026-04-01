@@ -1,0 +1,20 @@
+[workspace]
+members = [
+    "xtask",
+    "ch1",
+    "ch1-lab",
+    "ch2",
+    "ch3",
+    "ch4",
+    "user",
+    "console",
+    "syscall",
+    "kernel-context",
+    "kernel-vm",
+    "utils",
+]
+default-members = ["xtask"]
+
+[profile.release]
+opt-level = "s"
+debug = true

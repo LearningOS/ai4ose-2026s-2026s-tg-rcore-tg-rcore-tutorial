@@ -1,0 +1,9 @@
+[package]
+name = "user_lib"
+version = "0.0.1"
+edition = "2021"
+authors = ["YdrMaster <ydrml@hotmail.com>"]
+
+[dependencies]
+console = { path = "../console" }
+syscall = { path = "../syscall", features = ["user"] }

@@ -1,0 +1,17 @@
+[package]
+name = "ch3"
+version = "0.0.1"
+edition = "2021"
+authors = ["YdrMaster <ydrml@hotmail.com>"]
+
+[dependencies]
+sbi-rt = { git = "https://github.com/rustsbi/sbi-rt", branch = "dev" }
+riscv = "0.8.0"
+
+console = { path = "../console" }
+utils = { path = "../utils" }
+kernel-context = { path = "../kernel-context" }
+syscall = { path = "../syscall", features = ["kernel"] }
+
+[features]
+coop = []
